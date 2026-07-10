@@ -1,30 +1,36 @@
-# Main Heading
-Mango Website
-Project Description
+# Mango Website
 
-## Section Heading
-This project is a simple website created using HTML and CSS. The website introduces Mango, an influencer created by Marley. It includes a Home section, an About Us section, image cards, a Contact form, and a Footer with social media links and contact information.
+## Project Description
 
-### Smaller Heading
-Features:
+This project is a website created using HTML and CSS. The website introduces Mango, an influencer created by Marley. It includes a welcome section, an About Us section, image cards, a contact form, and a footer with social media links.
 
-- Home section with welcome message and image
-- About Us section
-- Three image cards using Flexbox
-- Contact form
-- Footer with copyright information, social media links, and contact details
-- Semantic HTML structure
--External CSS styling
+The goal of this project is to practice using semantic HTML, CSS Flexbox, images, forms, and webpage layout design.
 
-Technologies Used:
+## Features
 
-HTML5
-CSS3
+- Home section with a welcome message and image
+- About Us section describing the company
+- Three image boxes created with Flexbox
+- Contact form section
+- Footer with copyright information and social media links
+- Responsive and accessible webpage structure
 
-How to View the Project:
+## Technologies Used
+
+- HTML5
+- CSS3
+
+## How to View the Project
 
 1. Download or clone the project files.
-2. Open the project folder.
-3. Double-click the `index.html` file, or open it in a web browser.
-4. You can also open the project in Visual Studio Code and use the Live Server extension to view the website in your browser.
+2. Open the project folder in Visual Studio Code.
+3. Open the `index.html` file.
+4. Open it in a web browser to view the website.
 
+You can also use the Live Server extension in Visual Studio Code:
+
+1. Install Live Server.
+2. Right-click `index.html`.
+3. Select **Open with Live Server**.
+
+## Project Structure
