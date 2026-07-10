@@ -24,13 +24,13 @@ The goal of this project is to practice using semantic HTML, CSS Flexbox, images
 
 1. Download or clone the project files.
 2. Open the project folder in Visual Studio Code.
-3. Open the `index.html` file.
+3. Open the index.html file.
 4. Open it in a web browser to view the website.
 
 You can also use the Live Server extension in Visual Studio Code:
 
 1. Install Live Server.
-2. Right-click `index.html`.
+2. Right-click index.html.
 3. Select **Open with Live Server**.
 
-## Project Structure
+
