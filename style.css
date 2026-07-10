@@ -1,12 +1,16 @@
+
 body{
     font-family:Arial, sans-serif;
-    background:rgb(169, 111, 3);
+    background:rgb(193, 133, 22);
     margin:0;
 }
 
 header{
     background:white;
+    width:100%;
+    text-align:center;
     padding:20px;
+    
 }
 input:invalid {
   border-color: red;
@@ -27,8 +31,8 @@ input:invalid {
 button:focus,
 input:focus,
 textarea:focus {
-    outline: 3px solid blue;
-    outline-offset: 3px;
+    outline: 2px solid red;
+    outline-offset: 2px;
 }
 section{
     padding:30px;
@@ -44,6 +48,45 @@ section{
 img{
     width:300px;
     max-width:100%;
+  text-align:center;
+    display:block;
+    margin:0 auto;  
+}
+
+.container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 20px;              
+    min-height: 50
+
+}
+
+
+.box {
+    width: 250px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Images */
+.box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.box h3 {
+    margin-top: 15px;
+}
+
+.box p {
+    color: #555;
 }
 
 label{
@@ -74,8 +117,9 @@ a:focus,
 button:focus,
 input:focus,
 textarea:focus{
-    outline:3px solid blue;
-    outline-offset:3px;
+    outline:2px solid red
+    (255, 0, 0);
+    outline-offset:2px;
 }
 
 

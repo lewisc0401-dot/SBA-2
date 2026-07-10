@@ -9,16 +9,15 @@
 
 <body>
 
+</div>
 <header>
-<h1>My Portfolio</h1>
+<h1>Accessible Website with Mango</h1>
 
 <nav role="navigation" aria-label="Main Navigation">
 <ul class="nav-links">
 
 <li><a href="#home">Home</a></li>
-
 <li><a href="#about">About</a></li>
-
 <li><a href="#projects">Projects</a></li>
 <li><a href="#contact">Contact</a></li>
 
@@ -34,20 +33,27 @@
 <img src="Mango b_w.png"
 alt="Black and white image of mango">
 
+
 <p>
-Welcome to my portfolio website.
-</p>
-</section>
+<div class="container">
 
- <section id="projects">
+<div class="box">
+<img src="iimage1.jpg" alt="Image 1">
+<h3>Box One</h3>
+<p>This is the first box.</p>
+</div>
 
-<h2>Projects</h2>
-<article class="box">
-<h3>Project One</h3>
+<div class="box">
+<img src="images/image2.jpg" alt="Image 2">
+<h3>Box Two</h3>
+<p>This is the second box.</p>
+</div>
 
-                <p>
-                    This project demonstrates responsive web design.
-                </p>
+<div class="box">
+<img src="images/image3.jpg" alt="Image 3">
+<h3>Box Three</h3>  
+<p>This is the third box.</p>
+</div>
 
             </article>
 
@@ -91,34 +97,23 @@ Welcome to my portfolio website.
                 </small>
 
                 <br><br>
-
-                <label for="message">
-                    Message
-                </label>
+<label for="message">
+</label>
 
                 <textarea
                     id="message"
                     name="message"
                     rows="5"></textarea>
 
-                <br><br>
+<button role="button" aria-label="Click to submit the form">Submit</button>
+    <div role="alert" aria-live="polite">Form submitted successfully!</div>
 
-                <button
-                    type="submit"
-                    aria-label="Submit Contact Form">
-                    Submit
-                </button>
+</form>
+</section>
+<section>
+<p aria-live="polite" id="status">
 
-            </form>
-
-        </section>
-
-        <!-- Live Region -->
-        <section>
-
-            <p aria-live="polite" id="status">
-                Form status messages will appear here.
-            </p>
+</p>
 
         </section>
 
@@ -126,7 +121,7 @@ Welcome to my portfolio website.
 
     <footer>
 
-        <p>&copy; 2026 My Portfolio</p>
+        <p>2026 Accessible Website with Mango</p>
 
     </footer>
 
