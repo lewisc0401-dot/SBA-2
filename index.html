@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>My Portfolio</h1>
+
+<nav role="navigation" aria-label="Main Navigation">
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<section id="home">
+<h2>Welcome</h2>
+<img src="Mango b_w.png"
+alt="Black and white image of mango">
+
+<p>
+Welcome to my portfolio website.
+</p>
+</section>
+
+ <section id="projects">
+
+<h2>Projects</h2>
+<article class="box">
+<h3>Project One</h3>
+
+                <p>
+                    This project demonstrates responsive web design.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    aria-describedby="nameHelp">
+
+                <small id="nameHelp">
+                    Enter your first and last name.
+                </small>
+
+                <br><br>
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    aria-describedby="emailHelp">
+
+                <small id="emailHelp">
+                    Enter a valid email address.
+                </small>
+
+                <br><br>
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"></textarea>
+
+                <br><br>
+
+                <button
+                    type="submit"
+                    aria-label="Submit Contact Form">
+                    Submit
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Live Region -->
+        <section>
+
+            <p aria-live="polite" id="status">
+                Form status messages will appear here.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 My Portfolio</p>
+
+    </footer>
+
+</body>
+
+</html>
