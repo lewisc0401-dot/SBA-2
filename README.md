@@ -1,4 +1,4 @@
-# Mango Website
+# Accessible Website with Mango
 
 ## Project Description
 
